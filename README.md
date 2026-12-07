@@ -28,6 +28,7 @@
 | [08 DNS 与代理网络诊断](docs/08-dns-and-proxy-diagnostics.md) | 本地解析、代理侧解析与检测边界 |
 | [09 代理配置安全规范](docs/09-proxy-security.md) | 凭据保护、日志脱敏和 TLS 验证 |
 | [10 代理环境变量参考](docs/10-environment-variables.md) | HTTP_PROXY、HTTPS_PROXY、ALL_PROXY、NO_PROXY |\n| [11 代理端点连通性检查工具](docs/11-proxy-endpoint-checker.md) | 检查代理主机端口 TCP 连通性及 HTTPS 代理 TLS 握手 |
+| [12 VPN 与 Socks5 双层代理配置图文教程](docs/vpn-setup-guide.html) | 指纹浏览器、Windows v2rayN、iOS 小火箭、Android NekoBox |
 
 ## 快速开始
 
